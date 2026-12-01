@@ -9,6 +9,7 @@
     "skipLibCheck": true,
     "moduleResolution": "node16",
     "types": ["node"],
+    "rootDir": ".", // set the root directory to the current directory added because render is saying: Error: Cannot find module '/app/dist/src/index.js'
     "outDir": "dist"
   },
   "include": ["src/**/*", "tests/**/*"],
