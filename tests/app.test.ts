@@ -23,7 +23,7 @@ describe('GET /api/v1/add', () => {
     const res = await request.get('/api/v1/add').query({ a: '10', b: '5' });
 
     expect(res.statusCode).toEqual(200);
-    expect(res.body).toEqual({ result: 10 });
+    expect(res.body).toEqual({ result: 15 });
   });
 
   // negative
@@ -31,7 +31,7 @@ describe('GET /api/v1/add', () => {
     const res = await request.get('/api/v1/add').query({ a: '-10', b: '-5' });
 
     expect(res.statusCode).toEqual(200);
-    expect(res.body).toEqual({ result: -10 });
+    expect(res.body).toEqual({ result: -15 });
   });
 
   // missing a and b
